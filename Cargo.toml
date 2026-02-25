@@ -2,6 +2,11 @@
 name = "tit"
 version = "0.0.0"
 edition = "2024"
+license = "MIT OR Apache-2.0"
+authors = ["Joona Aalto <jondolf.dev@gmail.com>"]
+description = "Reserved for soft body physics simulation"
+documentation = "https://docs.rs/tit"
+repository = "https://github.com/Jondolf/tit"
 readme = "README.md"
 
 [dependencies]
